@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Faizan Ali 👋</h1>
+<h1 align="center">Hi, I'm Muhammad Faizan 👋</h1>
 <h3 align="center">Full Stack Web Developer | React.js • Next.js • Node.js • MongoDB • PostgreSQL</h3>
 
 <p align="center">
